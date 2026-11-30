@@ -10,29 +10,29 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="c-skill-creator" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16283E"/><stop offset="1" stop-color="#0A1522"/></linearGradient>
-<linearGradient id="sw-skill-creator" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8B33C" stop-opacity="0"/><stop offset=".5" stop-color="#E8B33C"/><stop offset="1" stop-color="#E8B33C" stop-opacity="0"/></linearGradient>
+<linearGradient id="c-skill-creator" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16181B"/><stop offset="1" stop-color="#121417"/></linearGradient>
+<linearGradient id="sw-skill-creator" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2CF1D" stop-opacity="0"/><stop offset=".5" stop-color="#F2CF1D"/><stop offset="1" stop-color="#F2CF1D" stop-opacity="0"/></linearGradient>
 <clipPath id="panel-skill-creator"><rect x="720" y="32" width="524" height="256" rx="14"/></clipPath>
 <clipPath id="bl-skill-creator"><rect x="0" y="286" width="676" height="6"/></clipPath>
 </defs>
 <rect width="1300" height="320" rx="16" fill="url(#c-skill-creator)"/>
-<rect x="0" y="0" width="6" height="320" rx="3" fill="#E8B33C"/>
-<text x="56" y="62" font-size="24" font-weight="700" fill="#E8B33C">⚒️ skill-creator</text>
-<text x="56" y="132" font-size="38" font-weight="800" fill="#E9EEF4">一句模糊的话，长成能干的 skill。</text>
-<text x="56" y="176" font-size="20" fill="#93A4B5">A vague sentence grows into a working skill.</text>
-<rect x="56" y="228" width="73" height="30" rx="15" fill="none" stroke="#E8B33C" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="92" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">P1–P5</text>
-<rect x="143.0" y="228" width="150" height="30" rx="15" fill="none" stroke="#E8B33C" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="218" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">evidence gates</text>
-<rect x="307.4" y="228" width="116" height="30" rx="15" fill="none" stroke="#E8B33C" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="365" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">validators</text>
-<path d="M56 289H676" stroke="rgba(147,164,181,.42)" stroke-width="1.2"/>
+<rect x="0" y="0" width="6" height="320" rx="3" fill="#F2CF1D"/>
+<text x="56" y="62" font-size="24" font-weight="700" fill="#F2CF1D">⚒️ skill-creator</text>
+<text x="56" y="132" font-size="38" font-weight="800" fill="#F4F1E8">一句模糊的话，长成能干的 skill。</text>
+<text x="56" y="176" font-size="20" fill="#A7ADB6">A vague sentence grows into a working skill.</text>
+<rect x="56" y="228" width="73" height="30" rx="15" fill="none" stroke="#F2CF1D" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="92" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">P1–P5</text>
+<rect x="143.0" y="228" width="150" height="30" rx="15" fill="none" stroke="#F2CF1D" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="218" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">evidence gates</text>
+<rect x="307.4" y="228" width="116" height="30" rx="15" fill="none" stroke="#F2CF1D" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="365" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">validators</text>
+<path d="M56 289H676" stroke="rgba(201,204,210,.40)" stroke-width="1.2"/>
 <g clip-path="url(#bl-skill-creator)"><rect class="sw" x="-320" y="287.5" width="320" height="3" rx="1.5" fill="url(#sw-skill-creator)"/></g>
 <g clip-path="url(#panel-skill-creator)">
 <rect x="720" y="32" width="524" height="256" fill="#0F1D2E"/>
 </g>
-<path d="M822 160H1142" stroke="#56C8F5" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 8"/><circle cx="822" cy="160" r="13" fill="#E8B33C" stroke="#E8B33C" stroke-width="2"/><circle cx="927" cy="160" r="13" fill="none" stroke="#E8B33C" stroke-width="2"/><circle cx="1037" cy="160" r="13" fill="none" stroke="#E8B33C" stroke-width="2"/><circle cx="1142" cy="160" r="13" fill="#E8B33C" stroke="#E8B33C" stroke-width="2"/><g class="pul"><path d="M968 202h28M975 209l7 7 7-7" stroke="#E8B33C" stroke-width="2" fill="none"/></g>
+<path d="M822 160H1142" stroke="#56C8F5" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 8"/><circle cx="822" cy="160" r="13" fill="#F2CF1D" stroke="#F2CF1D" stroke-width="2"/><circle cx="927" cy="160" r="13" fill="none" stroke="#F2CF1D" stroke-width="2"/><circle cx="1037" cy="160" r="13" fill="none" stroke="#F2CF1D" stroke-width="2"/><circle cx="1142" cy="160" r="13" fill="#F2CF1D" stroke="#F2CF1D" stroke-width="2"/><g class="pul"><path d="M968 202h28M975 209l7 7 7-7" stroke="#F2CF1D" stroke-width="2" fill="none"/></g>
 <g>
 </g>
-<rect x="720" y="32" width="524" height="256" rx="14" fill="none" stroke="#E8B33C" stroke-opacity=".4" stroke-width="1.5"/>
+<rect x="720" y="32" width="524" height="256" rx="14" fill="none" stroke="#F2CF1D" stroke-opacity=".4" stroke-width="1.5"/>
 </svg>

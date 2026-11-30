@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="c-token-pilot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16283E"/><stop offset="1" stop-color="#0A1522"/></linearGradient>
+<linearGradient id="c-token-pilot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16181B"/><stop offset="1" stop-color="#121417"/></linearGradient>
 <linearGradient id="sw-token-pilot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56C8F5" stop-opacity="0"/><stop offset=".5" stop-color="#56C8F5"/><stop offset="1" stop-color="#56C8F5" stop-opacity="0"/></linearGradient>
 <clipPath id="panel-token-pilot"><rect x="720" y="32" width="524" height="256" rx="14"/></clipPath>
 <clipPath id="bl-token-pilot"><rect x="0" y="286" width="676" height="6"/></clipPath>
@@ -18,15 +18,15 @@
 <rect width="1300" height="320" rx="16" fill="url(#c-token-pilot)"/>
 <rect x="0" y="0" width="6" height="320" rx="3" fill="#56C8F5"/>
 <text x="56" y="62" font-size="24" font-weight="700" fill="#56C8F5">🧾 token-pilot</text>
-<text x="56" y="132" font-size="38" font-weight="800" fill="#E9EEF4">AI 账单，一抬头就看见。</text>
-<text x="56" y="176" font-size="20" fill="#93A4B5">Every AI bill, right where you can see it.</text>
+<text x="56" y="132" font-size="38" font-weight="800" fill="#F4F1E8">AI 账单，一抬头就看见。</text>
+<text x="56" y="176" font-size="20" fill="#A7ADB6">Every AI bill, right where you can see it.</text>
 <rect x="56" y="228" width="116" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="114" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">local-only</text>
+<text x="114" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">local-only</text>
 <rect x="186.0" y="228" width="90" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="231" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">menubar</text>
+<text x="231" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">menubar</text>
 <rect x="290.2" y="228" width="125" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="352" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">zero upload</text>
-<path d="M56 289H676" stroke="rgba(147,164,181,.42)" stroke-width="1.2"/>
+<text x="352" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">zero upload</text>
+<path d="M56 289H676" stroke="rgba(201,204,210,.40)" stroke-width="1.2"/>
 <g clip-path="url(#bl-token-pilot)"><rect class="sw" x="-320" y="287.5" width="320" height="3" rx="1.5" fill="url(#sw-token-pilot)"/></g>
 <g clip-path="url(#panel-token-pilot)">
 <rect x="720" y="32" width="524" height="256" fill="#F7F9FB"/>
