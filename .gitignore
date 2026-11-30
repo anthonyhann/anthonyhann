@@ -1,1 +1,3 @@
-*.png
+# 只忽略仓库根目录散落的截图，assets/ 等子目录的 PNG 正常跟踪
+/*.png
+.DS_Store
