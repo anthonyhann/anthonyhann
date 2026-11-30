@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
-  <style>
-  @keyframes twinkle{0%,100%{opacity:.55}50%{opacity:1}}
-  .tw{animation:twinkle 2.4s ease-in-out infinite}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="170" viewBox="0 0 1300 170" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<style>
+@keyframes mer{0%,100%{transform:scaleX(.02)}12.5%,87.5%{transform:scaleX(.38)}25%,75%{transform:scaleX(.71)}37.5%,62.5%{transform:scaleX(.92)}50%{transform:scaleX(1)}}
+.mer{transform-box:fill-box;transform-origin:center;animation:mer 4.5s linear infinite}
+.m2{animation-delay:-1.5s}.m3{animation-delay:-3s}
+@keyframes cur{0%,49.9%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:cur 1.1s steps(1) infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-  <defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#13263C"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient></defs>
-  <rect width="1200" height="140" rx="14" fill="url(#f)"/>
-  <rect x="0" y="0" width="1200" height="140" rx="14" fill="none" stroke="#E8B33C" stroke-opacity="0.35" stroke-width="2"/>
-  <text x="56" y="66" font-size="28" font-weight="700" fill="#E6EDF3">觉得有用的话，一颗 <tspan class="tw">star</tspan> 就是对我最大的鼓励 ⭐</text>
-  <text x="56" y="108" font-size="19" fill="#8CA0B3">If something here sparks an idea, a star means a lot. Thanks for stopping by.</text>
+<defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16283E"/><stop offset="1" stop-color="#0A1522"/></linearGradient></defs>
+<rect width="1300" height="170" rx="14" fill="url(#fg)"/>
+<rect x="0" y="0" width="1300" height="170" rx="14" fill="none" stroke="#E8B33C" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="650" y="70" text-anchor="middle" font-size="28" font-weight="700" fill="#E9EEF4">觉得有用的话，一颗 <tspan class="cur" fill="#E8B33C">star</tspan> 就是对我最大的鼓励 ⭐</text>
+<text x="650" y="108" text-anchor="middle" font-size="19" fill="#93A4B5">If something here sparks an idea, a star means a lot. Thanks for stopping by.</text>
+<g fill="none" stroke="#E8B33C" stroke-width="2"><circle cx="650" cy="140" r="7"/><path d="M639 140H661"/></g>
+<g fill="none" stroke="#E8B33C" stroke-width="1.4"><ellipse class="mer" vector-effect="non-scaling-stroke" cx="650" cy="140" rx="7" ry="11"/><ellipse class="mer m2" vector-effect="non-scaling-stroke" cx="650" cy="140" rx="7" ry="11"/><ellipse class="mer m3" vector-effect="non-scaling-stroke" cx="650" cy="140" rx="7" ry="11"/></g>
 </svg>
