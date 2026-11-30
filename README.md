@@ -89,6 +89,22 @@
   <img src="assets/divider-dark.svg" width="100%" alt="">
 </picture>
 
+## 💬 公众号
+
+欢迎关注「**请让AI先试试**」——AI 工具的一线实测与踩坑记录，和这里的项目一样，都是先让 AI 试试，再把结果摊开给你看。
+
+Welcome to follow my WeChat official account *Let AI Try First* — hands-on field notes on AI tools, published the same way: let AI try it, then show you the results.
+
+<a href="assets/wechat-mp-qrcode.jpg"><img src="assets/wechat-mp-qrcode.jpg" width="280" alt="公众号「请让AI先试试」二维码"></a>
+
+微信扫一扫关注；手机上长按识别即可。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-dark.svg" width="100%" alt="">
+</picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
