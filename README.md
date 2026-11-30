@@ -9,6 +9,9 @@
 
 <a href="https://github.com/anthonyhann?tab=followers"><img src="https://img.shields.io/github/followers/anthonyhann?style=for-the-badge&amp;logo=github&amp;label=followers" alt="followers"></a>
 <a href="https://github.com/anthonyhann?tab=repositories"><img src="https://img.shields.io/badge/repos-27-0D1B2A?style=for-the-badge&amp;logo=github" alt="repos"></a>
+<a href="https://x.com/AnthonyHan_"><img src="https://img.shields.io/badge/X-@AnthonyHan_-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @AnthonyHan_"></a>
+<a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/微信群-让AI先试试-07C160?style=for-the-badge&amp;logo=wechat&amp;logoColor=white" alt="微信群：让AI先试试"></a>
+<a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/支持作者-微信打赏-1FA36B?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=white" alt="支持作者"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
@@ -89,15 +92,28 @@
   <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
 </picture>
 
-## 💬 公众号
+## 💬 社区与支持 · Community & Support
 
-欢迎关注「**请让AI先试试**」——AI 工具的一线实测与踩坑记录，和这里的项目一样，都是先让 AI 试试，再把结果摊开给你看。
+<!-- 微信群二维码 2026-12-07 前有效，过期后重新截图替换 assets/wechat-group-qrcode.png -->
 
-Welcome to follow my WeChat official account *Let AI Try First* — hands-on field notes on AI tools, published the same way: let AI try it, then show you the results.
+<table>
+<tr>
+<td align="center" valign="top" width="34%">
+<b>📢 公众号 · 请让AI先试试</b><br><sub>AI 工具的一线实测与踩坑记录<br>Field notes: let AI try it, then show you the results</sub><br><br>
+<a href="assets/wechat-mp-qrcode.jpg"><img src="assets/wechat-mp-qrcode.jpg" width="220" alt="公众号「请让AI先试试」二维码"></a><br><sub>微信扫一扫关注</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<b>💬 微信群 · 让AI先试试</b><br><sub>和同路人一起聊 AI 工具与 Agent 实战<br>Chat with fellow builders in WeChat</sub><br><br>
+<a href="assets/wechat-group-qrcode.png"><img src="assets/wechat-group-qrcode.png" width="220" alt="微信群「让AI先试试」二维码"></a><br><sub>微信扫码进群（二维码 12月7日前有效）</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<b>☕️ 支持作者</b><br><sub>如果项目帮到了你，请我喝杯咖啡<br>If these tools helped you, buy me a coffee</sub><br><br>
+<a href="assets/wechat-pay-qrcode.jpg"><img src="assets/wechat-pay-qrcode.jpg" width="220" alt="微信支付打赏码"></a><br><sub>微信扫一扫打赏</sub>
+</td>
+</tr>
+</table>
 
-<a href="assets/wechat-mp-qrcode.jpg"><img src="assets/wechat-mp-qrcode.jpg" width="280" alt="公众号「请让AI先试试」二维码"></a>
-
-微信扫一扫关注；手机上长按识别即可。
+也可以在 <a href="https://x.com/AnthonyHan_">X（@AnthonyHan_）</a> 上找我。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
