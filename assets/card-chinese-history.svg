@@ -1,11 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <style>
+  @keyframes bar{0%,100%{opacity:.7}50%{opacity:1}}
+  .bar{animation:bar 3s ease-in-out infinite}
+  @keyframes pill{0%,100%{stroke-opacity:.3}50%{stroke-opacity:.9}}
+  .pill{animation:pill 3.2s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
   <defs><linearGradient id="c-chinese-history" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#13263C"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient></defs>
   <rect width="1200" height="240" rx="16" fill="url(#c-chinese-history)"/>
-  <rect x="0" y="0" width="8" height="240" rx="4" fill="#E8B33C"/>
+  <rect class="bar" x="0" y="0" width="8" height="240" rx="4" fill="#E8B33C"/>
   <text x="56" y="64" font-size="26" font-weight="700" fill="#E8B33C">🏯 chinese-history</text>
   <text x="56" y="140" font-size="42" font-weight="800" fill="#E6EDF3">3327 件文物，件件可溯源。</text>
   <text x="56" y="192" font-size="22" fill="#8CA0B3">3,327 artifacts, every one traceable.</text>
-  <rect x="1032" y="176" width="128" height="38" rx="19" fill="none" stroke="#E8B33C" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect class="pill" x="1032" y="176" width="128" height="38" rx="19" fill="none" stroke="#E8B33C" stroke-opacity="0.7" stroke-width="1.5"/>
   <text x="1096" y="201" font-size="18" fill="#E8B33C">GitHub</text>
 </svg>

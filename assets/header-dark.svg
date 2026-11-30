@@ -1,11 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <style>
+  @keyframes sweep{0%{transform:scaleX(0);opacity:0}15%{opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+  .sweep{transform-box:fill-box;transform-origin:left center;animation:sweep 5s cubic-bezier(.6,0,.2,1) infinite}
+  @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-26px,14px)}}
+  .orb{animation:drift 9s ease-in-out infinite}
+  @keyframes blink{0%,49.9%{opacity:1}50%,100%{opacity:.2}}
+  .dot{animation:blink 1.6s steps(1) infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
   <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#13263C"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient></defs>
   <rect width="1200" height="220" rx="14" fill="url(#g)"/>
   <rect x="0" y="0" width="1200" height="220" rx="14" fill="none" stroke="#E8B33C" stroke-opacity="0.35" stroke-width="2"/>
-  <circle cx="1120" cy="30" r="90" fill="#56C8F5" opacity="0.10"/>
+  <circle class="orb" cx="1120" cy="30" r="90" fill="#56C8F5" opacity="0.10"/>
   <circle cx="60" cy="210" r="70" fill="#E8B33C" opacity="0.10"/>
-  <text x="56" y="66" font-size="20" font-weight="600" fill="#8CA0B3" letter-spacing="6">ANTHONY · BUILD IN PUBLIC</text>
+  <text x="56" y="66" font-size="20" font-weight="600" fill="#8CA0B3" letter-spacing="6">ANTHONY · BUILD IN PUBLIC<tspan class="dot" fill="#E8B33C">_</tspan></text>
   <text x="56" y="130" font-size="30" font-weight="800" fill="#E6EDF3">为 AI Agent 造工具<tspan fill="#E8B33C"> —— </tspan>编排 · 技能 · 本地数据</text>
-  <text x="56" y="178" font-size="20" fill="#8CA0B3">Building tools for AI agents: orchestration · skills · local data.</text>
+  <rect class="sweep" x="56" y="146" width="430" height="4" rx="2" fill="#E8B33C"/>
+  <text x="56" y="184" font-size="20" fill="#8CA0B3">Building tools for AI agents: orchestration · skills · local data.</text>
 </svg>

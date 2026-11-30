@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <style>
+  @keyframes flow{to{stroke-dashoffset:-48}}
+  .flow{stroke-dasharray:10 14;animation:flow 1.6s linear infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
   <defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#B8860B" stop-opacity="0"/><stop offset="0.5" stop-color="#B8860B"/><stop offset="1" stop-color="#1F6FA8" stop-opacity="0"/></linearGradient></defs>
-  <line x1="60" y1="18" x2="1140" y2="18" stroke="url(#d)" stroke-width="2" stroke-linecap="round"/>
+  <line class="flow" x1="60" y1="18" x2="1140" y2="18" stroke="url(#d)" stroke-width="2" stroke-linecap="round"/>
 </svg>
