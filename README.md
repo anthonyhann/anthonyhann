@@ -105,10 +105,9 @@
 </td>
 <td align="center" valign="top" width="33%">
 <b>💬 微信群 · 让AI先试试</b><br><sub>和同路人一起聊 AI 工具与 Agent 实战<br>Chat with fellow builders in WeChat</sub><br><br>
-<b>入群三步</b><br><br>
-1️⃣ 微信扫码关注公众号<br>
-2️⃣ 公众号里发送「<b>进群</b>」<br>
-3️⃣ 收到入群二维码，扫码进群
+<a href="assets/wechat-group-qrcode.png"><img src="assets/wechat-group-qrcode.png?v=2" width="220" alt="微信群「让AI先试试」二维码"></a><br>
+<sub>微信扫码进群（二维码 12月7日前有效）</sub><br><br>
+<sub>过期了？关注左侧公众号，回复「<b>进群</b>」获取最新群码</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <b>☕️ 支持作者</b><br><sub>如果项目帮到了你，请我喝杯咖啡<br>If these tools helped you, buy me a coffee</sub><br><br>
