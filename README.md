@@ -10,6 +10,7 @@
 <a href="https://github.com/anthonyhann?tab=followers"><img src="https://img.shields.io/github/followers/anthonyhann?style=for-the-badge&amp;logo=github&amp;label=followers" alt="followers"></a>
 <a href="https://github.com/anthonyhann?tab=repositories"><img src="https://img.shields.io/badge/repos-27-0D1B2A?style=for-the-badge&amp;logo=github" alt="repos"></a>
 <a href="https://x.com/AnthonyHan_"><img src="https://img.shields.io/badge/X-@AnthonyHan_-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @AnthonyHan_"></a>
+<a href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%88%E8%AE%A9AI%E5%85%88%E8%AF%95%E8%AF%95"><img src="https://img.shields.io/badge/小红书-先让AI先试试-FF2442?style=for-the-badge&amp;logo=xiaohongshu&amp;logoColor=white" alt="小红书：先让AI先试试"></a>
 <a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/微信群-让AI先试试-07C160?style=for-the-badge&amp;logo=wechat&amp;logoColor=white" alt="微信群：让AI先试试"></a>
 <a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/支持作者-微信打赏-1FA36B?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=white" alt="支持作者"></a>
 
@@ -94,7 +95,7 @@
 
 ## 💬 社区与支持 · Community & Support
 
-<!-- 微信群二维码 2026-12-07 前有效，过期后重新截图替换 assets/wechat-group-qrcode.png -->
+<!-- 微信群入口走公众号关键词自动回复（规则「进群」→ 图片回复），README 侧永不过期；群码更新只需在 mp 后台编辑规则换图 -->
 
 <table>
 <tr>
@@ -104,7 +105,10 @@
 </td>
 <td align="center" valign="top" width="33%">
 <b>💬 微信群 · 让AI先试试</b><br><sub>和同路人一起聊 AI 工具与 Agent 实战<br>Chat with fellow builders in WeChat</sub><br><br>
-<a href="assets/wechat-group-qrcode.png"><img src="assets/wechat-group-qrcode.png" width="220" alt="微信群「让AI先试试」二维码"></a><br><sub>微信扫码进群（二维码 12月7日前有效）</sub>
+<b>入群三步</b><br><br>
+1️⃣ 微信扫码关注公众号<br>
+2️⃣ 公众号里发送「<b>进群</b>」<br>
+3️⃣ 收到入群二维码，扫码进群
 </td>
 <td align="center" valign="top" width="33%">
 <b>☕️ 支持作者</b><br><sub>如果项目帮到了你，请我喝杯咖啡<br>If these tools helped you, buy me a coffee</sub><br><br>
