@@ -1,18 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
-  <style>
-  @keyframes bar{0%,100%{opacity:.7}50%{opacity:1}}
-  .bar{animation:bar 3s ease-in-out infinite}
-  @keyframes pill{0%,100%{stroke-opacity:.3}50%{stroke-opacity:.9}}
-  .pill{animation:pill 3.2s ease-in-out infinite}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="320" viewBox="0 0 1300 320" font-family="-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<style>
+@keyframes sw{0%{transform:translateX(0)}70%,100%{transform:translateX(520px)}}
+.sw{animation:sw 4.5s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes mer{0%,100%{transform:scaleX(.02)}12.5%,87.5%{transform:scaleX(.38)}25%,75%{transform:scaleX(.71)}37.5%,62.5%{transform:scaleX(.92)}50%{transform:scaleX(1)}}
+.mer{transform-box:fill-box;transform-origin:center;animation:mer 4.5s linear infinite}
+.m2{animation-delay:-1.5s}.m3{animation-delay:-3s}
+@keyframes pul{0%,100%{opacity:.35}50%{opacity:1}}
+.pul{animation:pul 3s ease-in-out infinite}.p2{animation-delay:-1s}.p3{animation-delay:-2s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-  <defs><linearGradient id="c-skill-eval-optimizer" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#13263C"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient></defs>
-  <rect width="1200" height="240" rx="16" fill="url(#c-skill-eval-optimizer)"/>
-  <rect class="bar" x="0" y="0" width="8" height="240" rx="4" fill="#56C8F5"/>
-  <text x="56" y="64" font-size="26" font-weight="700" fill="#56C8F5">📈 skill-eval-optimizer</text>
-  <text x="56" y="140" font-size="42" font-weight="800" fill="#E6EDF3">skill 也能像模型一样训练。</text>
-  <text x="56" y="192" font-size="22" fill="#8CA0B3">Train your skills like a model.</text>
-  <rect class="pill" x="1032" y="176" width="128" height="38" rx="19" fill="none" stroke="#56C8F5" stroke-opacity="0.7" stroke-width="1.5"/>
-  <text x="1096" y="201" font-size="18" fill="#56C8F5">GitHub</text>
+<defs>
+<linearGradient id="c-skill-eval-optimizer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16283E"/><stop offset="1" stop-color="#0A1522"/></linearGradient>
+<linearGradient id="sw-skill-eval-optimizer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56C8F5" stop-opacity="0"/><stop offset=".5" stop-color="#56C8F5"/><stop offset="1" stop-color="#56C8F5" stop-opacity="0"/></linearGradient>
+<clipPath id="panel-skill-eval-optimizer"><rect x="720" y="32" width="524" height="256" rx="14"/></clipPath>
+<clipPath id="bl-skill-eval-optimizer"><rect x="0" y="286" width="676" height="6"/></clipPath>
+</defs>
+<rect width="1300" height="320" rx="16" fill="url(#c-skill-eval-optimizer)"/>
+<rect x="0" y="0" width="6" height="320" rx="3" fill="#56C8F5"/>
+<text x="56" y="62" font-size="24" font-weight="700" fill="#56C8F5">📈 skill-eval-optimizer</text>
+<text x="56" y="132" font-size="38" font-weight="800" fill="#E9EEF4">skill 也能像模型一样训练。</text>
+<text x="56" y="176" font-size="20" fill="#93A4B5">Train your skills like a model.</text>
+<rect x="56" y="228" width="142" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="127" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">8-dim scoring</text>
+<rect x="211.8" y="228" width="116" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="270" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">hill-climb</text>
+<rect x="341.8" y="228" width="125" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="404" y="249" text-anchor="middle" font-size="16" fill="#93A4B5">git ratchet</text>
+<path d="M56 289H676" stroke="rgba(147,164,181,.42)" stroke-width="1.2"/>
+<g clip-path="url(#bl-skill-eval-optimizer)"><rect class="sw" x="-320" y="287.5" width="320" height="3" rx="1.5" fill="url(#sw-skill-eval-optimizer)"/></g>
+<g clip-path="url(#panel-skill-eval-optimizer)">
+<rect x="720" y="32" width="524" height="256" fill="#0F1D2E"/>
+</g>
+<path d="M802 230L892 180L972 205L1062 130L1162 90" stroke="#56C8F5" stroke-width="2.5" fill="none"/>
+<path d="M1062 130L1162 90" stroke="#56C8F5" stroke-opacity=".6" stroke-width="2" fill="none" stroke-dasharray="5 7"/>
+<circle class="pul p2" cx="1162" cy="90" r="6" fill="#56C8F5"/>
+<g class="pul p3"><path d="M892 180l0-0" stroke="#56C8F5"/><circle cx="892" cy="180" r="4" fill="#56C8F5"/><circle cx="972" cy="205" r="4" fill="#56C8F5"/><circle cx="802" cy="230" r="4" fill="#56C8F5"/></g>
+<g>
+</g>
+<rect x="720" y="32" width="524" height="256" rx="14" fill="none" stroke="#56C8F5" stroke-opacity=".4" stroke-width="1.5"/>
 </svg>
