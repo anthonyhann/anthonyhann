@@ -10,25 +10,25 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="c-motion-director" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16181B"/><stop offset="1" stop-color="#121417"/></linearGradient>
-<linearGradient id="sw-motion-director" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56C8F5" stop-opacity="0"/><stop offset=".5" stop-color="#56C8F5"/><stop offset="1" stop-color="#56C8F5" stop-opacity="0"/></linearGradient>
-<clipPath id="panel-motion-director"><rect x="720" y="32" width="524" height="256" rx="14"/></clipPath>
-<clipPath id="bl-motion-director"><rect x="0" y="286" width="676" height="6"/></clipPath>
+<linearGradient id="c-openstudio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16181B"/><stop offset="1" stop-color="#121417"/></linearGradient>
+<linearGradient id="sw-openstudio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56C8F5" stop-opacity="0"/><stop offset=".5" stop-color="#56C8F5"/><stop offset="1" stop-color="#56C8F5" stop-opacity="0"/></linearGradient>
+<clipPath id="panel-openstudio"><rect x="720" y="32" width="524" height="256" rx="14"/></clipPath>
+<clipPath id="bl-openstudio"><rect x="0" y="286" width="676" height="6"/></clipPath>
 </defs>
-<rect width="1300" height="320" rx="16" fill="url(#c-motion-director)"/>
+<rect width="1300" height="320" rx="16" fill="url(#c-openstudio)"/>
 <rect x="0" y="0" width="6" height="320" rx="3" fill="#56C8F5"/>
-<text x="56" y="62" font-size="24" font-weight="700" fill="#56C8F5">🎬 motion-director</text>
-<text x="56" y="132" font-size="38" font-weight="800" fill="#F4F1E8">视频是算出来的，不是抽出来的。</text>
-<text x="56" y="176" font-size="20" fill="#A7ADB6">Video is computed, not sampled.</text>
+<text x="56" y="62" font-size="24" font-weight="700" fill="#56C8F5">🎬 openstudio</text>
+<text x="56" y="132" font-size="38" font-weight="800" fill="#F4F1E8">一条片，从脚本长成工程。</text>
+<text x="56" y="176" font-size="20" fill="#A7ADB6">One film grows from script to editable project.</text>
 <rect x="56" y="228" width="125" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="118" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">spec-driven</text>
-<rect x="194.6" y="228" width="142" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="266" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">deterministic</text>
-<rect x="350.4" y="228" width="56" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
-<text x="378" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">NLE</text>
+<text x="118" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">human+agent</text>
+<rect x="194.6" y="228" width="99" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="244" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">5 covers</text>
+<rect x="307.4" y="228" width="73" height="30" rx="15" fill="none" stroke="#56C8F5" stroke-opacity=".45" stroke-width="1.2"/>
+<text x="344" y="249" text-anchor="middle" font-size="16" fill="#A7ADB6">G0–G8</text>
 <path d="M56 289H676" stroke="rgba(201,204,210,.40)" stroke-width="1.2"/>
-<g clip-path="url(#bl-motion-director)"><rect class="sw" x="-320" y="287.5" width="320" height="3" rx="1.5" fill="url(#sw-motion-director)"/></g>
-<g clip-path="url(#panel-motion-director)">
+<g clip-path="url(#bl-openstudio)"><rect class="sw" x="-320" y="287.5" width="320" height="3" rx="1.5" fill="url(#sw-openstudio)"/></g>
+<g clip-path="url(#panel-openstudio)">
 <rect x="720" y="32" width="524" height="256" fill="#0F1D2E"/>
 </g>
 <g class="pul p3"><rect x="832" y="65" width="300" height="190" rx="12" fill="none" stroke="#56C8F5" stroke-opacity=".5" stroke-width="1.5"/></g>

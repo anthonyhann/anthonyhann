@@ -8,6 +8,7 @@
 import fcntl
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -15,8 +16,8 @@ from playwright.sync_api import sync_playwright
 PROFILE_BASE = Path.home() / ".easel-browser-profiles"
 MP_HOME = "https://mp.weixin.qq.com/"
 REPLY_URL = "https://mp.weixin.qq.com/misc/appmsgtemplate?action=modal_reply&lang=zh_CN"
-GROUP_QR = Path(__file__).resolve().parent.parent / "assets" / "wechat-group-qrcode.png"
-OUT = Path("/tmp/mp-ar")
+GROUP_QR = Path(__file__).resolve().parent.parent / "assets" / "wechat-group-qrcode.jpg"
+OUT = Path(tempfile.gettempdir()) / "mp-ar"
 OUT.mkdir(exist_ok=True)
 LAUNCH_ARGS = ["--disable-blink-features=AutomationControlled", "--no-first-run"]
 

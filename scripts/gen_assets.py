@@ -12,10 +12,12 @@ v3 相对 v2 的关键修正（逐条来自参考方解剖结论）：
 8. 去掉 v2 的外圈描边（参考方不用边框，靠网格与留白撑质感）
 """
 import base64
+import os
 import random
 from pathlib import Path
 
-ASSETS = Path(__file__).resolve().parent.parent / "assets"
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "assets"
 ASSETS.mkdir(exist_ok=True)
 
 # ---- 色板（参考方实测） ----
@@ -60,13 +62,22 @@ DOT = """@keyframes dot{0%,100%{opacity:.15}50%{opacity:.9}}
 .dot{animation:dot 3.6s ease-in-out infinite}.d2{animation-delay:-1.2s}.d3{animation-delay:-2.4s}"""
 
 
-def b64(path: str) -> str:
-    return base64.b64encode(Path(path).read_bytes()).decode()
+def b64(path: Path) -> str:
+    return base64.b64encode(path.read_bytes()).decode()
 
 
-IMG_TOKEN_PILOT = b64("/tmp/tp-card.png")
-IMG_AGENT_MESH = b64("/Users/hanqiang/www/github/agent-mesh/docs/assets/dag-demo.gif")
-IMG_CHINESE_HISTORY = b64("/tmp/ch-card.png")
+def optional_b64(env_name: str, relative: str) -> str:
+    path = Path(os.environ.get(env_name, ROOT.parent / relative))
+    return b64(path) if path.exists() else ""
+
+
+IMG_TOKEN_PILOT = optional_b64("TOKEN_PILOT_CARD", "../token-pilot/assets/card.png")
+IMG_AGENT_MESH = optional_b64("AGENT_MESH_GIF", "../agent-mesh/docs/assets/dag-demo.gif")
+IMG_CHINESE_HISTORY = optional_b64("CHINESE_HISTORY_CARD", "../chinese-history/docs/assets/hero.png")
+
+
+def image_or_motif(payload: str, bg: str, fit: str, fallback: str):
+    return ("img", payload, bg, fit) if payload else ("motif", fallback, None, None)
 
 
 def emblem(cx: float, cy: float, color: str) -> str:
@@ -89,7 +100,7 @@ def header(light: bool) -> str:
     cur_c = "#B8860B" if light else GOLD
     hair = HAIR_L if light else "rgba(255,255,255,.12)"
     # 项目索引：站位间距 150px，下划线宽 96
-    idx = [("01", "MESH", a1), ("02", "VIDEO", BLUE), ("03", "SKILLS", PURPLE), ("04", "DATA", CORAL)]
+    idx = [("01", "MESH", a1), ("02", "STUDIO", BLUE), ("03", "SKILLS", PURPLE), ("04", "DATA", CORAL)]
     ix, iy = 544, 182
     squares = ""
     for i, (num, name, c) in enumerate(idx):
@@ -115,13 +126,13 @@ def header(light: bool) -> str:
 <!-- 左：身份区 -->
 <text x="64" y="102" font-size="54" font-weight="900" fill="{t1}">Anthony</text>
 <text x="66" y="136" font-family="{FMONO}" font-size="17" fill="{t2}">@anthonyhann</text>
-<text x="64" y="216" font-family="{FMONO}" font-size="13" letter-spacing="4" fill="{t2}">BUILD IN PUBLIC · AI AGENT TOOLS</text>
+<text x="64" y="216" font-family="{FMONO}" font-size="13" letter-spacing="4" fill="{t2}">BUILD IN PUBLIC · AGENT + VIDEO TOOLS</text>
 <!-- 中：竖发丝线 -->
 <rect x="500" y="40" width="1" height="160" fill="{hair}"/>
 <!-- 右：宣言区 -->
 <text x="544" y="94" font-size="30" font-weight="800" fill="{t1}">让 Agent，自己干活。</text>
 <rect class="cur" x="878" y="68" width="11" height="28" rx="1.5" fill="{cur_c}"/>
-<text x="546" y="132" font-family="{FSER}" font-style="italic" font-size="19" fill="{t2}">Build in public, ship agents that work for you.</text>
+<text x="546" y="132" font-family="{FSER}" font-style="italic" font-size="19" fill="{t2}">Build in public, ship agents and films.</text>
 <!-- 右：项目索引走马灯（nav 8s 分段跳转） -->
 {squares}
 <g clip-path="url(#ul)"><rect class="sw" x="-260" y="166" width="240" height="3" rx="1.5" fill="url(#swg)"/></g>
@@ -208,9 +219,9 @@ def footer(light: bool) -> str:
 # (repo, emoji, accent, 钩子CN, 钩子EN, chips, 图或母题)
 PROJECTS = [
     ("agent-mesh", "🕸️", GOLD, "一群 Agent，像团队一样干活。", "One mesh of agents, working like a team.",
-     ["8 engines", "DAG", "TUI board"], ("img", f"data:image/gif;base64,{IMG_AGENT_MESH}", "#F7F9FB", "xMidYMid meet")),
-    ("motion-director", "🎬", CYAN, "视频是算出来的，不是抽出来的。", "Video is computed, not sampled.",
-     ["spec-driven", "deterministic", "NLE"], ("motif", "film", None, None)),
+     ["8 engines", "DAG", "TUI board"], image_or_motif(f"data:image/gif;base64,{IMG_AGENT_MESH}" if IMG_AGENT_MESH else "", "#F7F9FB", "xMidYMid meet", "graph")),
+    ("openstudio", "🎬", CYAN, "一条片，从脚本长成工程。", "One film grows from script to editable project.",
+     ["human+agent", "5 covers", "G0–G8"], ("motif", "film", None, None)),
     ("skill-creator", "⚒️", GOLD, "一句模糊的话，长成能干的 skill。", "A vague sentence grows into a working skill.",
      ["P1–P5", "evidence gates", "validators"], ("motif", "pipeline", None, None)),
     ("skill-eval-optimizer", "📈", CYAN, "skill 也能像模型一样训练。", "Train your skills like a model.",
@@ -218,9 +229,9 @@ PROJECTS = [
     ("knowledge-wiki", "📚", GOLD, "知识是编译出来的，不是存出来的。", "Knowledge is compiled, not just stored.",
      ["12 templates", "14-step intake", "3-tier trust"], ("motif", "graph", None, None)),
     ("token-pilot", "🧾", CYAN, "AI 账单，一抬头就看见。", "Every AI bill, right where you can see it.",
-     ["local-only", "menubar", "zero upload"], ("img", f"data:image/png;base64,{IMG_TOKEN_PILOT}", "#F7F9FB", "xMidYMid slice")),
+     ["local-only", "menubar", "zero upload"], image_or_motif(f"data:image/png;base64,{IMG_TOKEN_PILOT}" if IMG_TOKEN_PILOT else "", "#F7F9FB", "xMidYMid slice", "graph")),
     ("chinese-history", "🏯", GOLD, "3327 件文物，件件可溯源。", "3,327 artifacts, every one traceable.",
-     ["4497 entities", "sources mandatory", "CC0"], ("img", f"data:image/png;base64,{IMG_CHINESE_HISTORY}", "#0F1D2E", "xMidYMid slice")),
+     ["4497 entities", "sources mandatory", "CC0"], image_or_motif(f"data:image/png;base64,{IMG_CHINESE_HISTORY}" if IMG_CHINESE_HISTORY else "", "#0F1D2E", "xMidYMid slice", "graph")),
 ]
 
 

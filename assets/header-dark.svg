@@ -22,15 +22,15 @@
 <!-- 左：身份区 -->
 <text x="64" y="102" font-size="54" font-weight="900" fill="#F4F1E8">Anthony</text>
 <text x="66" y="136" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#A7ADB6">@anthonyhann</text>
-<text x="64" y="216" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#A7ADB6">BUILD IN PUBLIC · AI AGENT TOOLS</text>
+<text x="64" y="216" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#A7ADB6">BUILD IN PUBLIC · AGENT + VIDEO TOOLS</text>
 <!-- 中：竖发丝线 -->
 <rect x="500" y="40" width="1" height="160" fill="rgba(255,255,255,.12)"/>
 <!-- 右：宣言区 -->
 <text x="544" y="94" font-size="30" font-weight="800" fill="#F4F1E8">让 Agent，自己干活。</text>
 <rect class="cur" x="878" y="68" width="11" height="28" rx="1.5" fill="#F2CF1D"/>
-<text x="546" y="132" font-family="Georgia,'Times New Roman','Songti SC',serif" font-style="italic" font-size="19" fill="#A7ADB6">Build in public, ship agents that work for you.</text>
+<text x="546" y="132" font-family="Georgia,'Times New Roman','Songti SC',serif" font-style="italic" font-size="19" fill="#A7ADB6">Build in public, ship agents and films.</text>
 <!-- 右：项目索引走马灯（nav 8s 分段跳转） -->
-<rect x="544" y="171" width="10" height="10" rx="2" fill="#F2CF1D"/><text x="564" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">01 MESH</text><rect x="694" y="171" width="10" height="10" rx="2" fill="#4F78EE"/><text x="714" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">02 VIDEO</text><rect x="844" y="171" width="10" height="10" rx="2" fill="#9A86FF"/><text x="864" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">03 SKILLS</text><rect x="994" y="171" width="10" height="10" rx="2" fill="#FF6B4F"/><text x="1014" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">04 DATA</text>
+<rect x="544" y="171" width="10" height="10" rx="2" fill="#F2CF1D"/><text x="564" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">01 MESH</text><rect x="694" y="171" width="10" height="10" rx="2" fill="#4F78EE"/><text x="714" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">02 STUDIO</text><rect x="844" y="171" width="10" height="10" rx="2" fill="#9A86FF"/><text x="864" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">03 SKILLS</text><rect x="994" y="171" width="10" height="10" rx="2" fill="#FF6B4F"/><text x="1014" y="181" font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="1" fill="#F4F1E8">04 DATA</text>
 <g clip-path="url(#ul)"><rect class="sw" x="-260" y="166" width="240" height="3" rx="1.5" fill="url(#swg)"/></g>
 <path d="M544 167H964" stroke="rgba(255,255,255,.12)" stroke-width="1.2"/>
 <rect class="nav" x="544" y="194" width="96" height="4" rx="2" fill="#F2CF1D"/>

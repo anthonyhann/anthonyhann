@@ -1,96 +1,122 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=3">
-  <img src="assets/header-dark.svg?v=3" width="100%" alt="Anthony · Build in Public。为 AI Agent 造工具——编排 · 技能 · 本地数据。Building tools for AI agents: orchestration · skills · local data.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=4">
+  <img src="assets/header-dark.svg?v=4" width="100%" alt="Anthony · Build in Public。为 AI Agent 造工具——编排 · 视频工程 · 技能 · 本地数据。Building agent and video tools: orchestration · production · skills · local data.">
 </picture>
 
-<b>Build in public。我相信好的 Agent 工具要能被验证：可派单、可评测、可溯源。下面每个项目都在公开中一点点长大。</b><br>
-<b>Building in public. I believe agent tooling should be verifiable: dispatchable, evaluable, traceable. Every project below is growing up in the open.</b>
+<b>Build in public。我相信好的 Agent 工具要能被验证：可派单、可评测、可溯源；好的视频工具也要能被重做：同一条片，人能改，Agent 也能接着做。</b><br>
+<b>Building in public. Agent tooling should be dispatchable, evaluable and traceable; video tooling should be reproducible — one film that both humans and agents can keep editing.</b>
 
-<a href="https://github.com/anthonyhann?tab=followers"><img src="https://img.shields.io/github/followers/anthonyhann?style=for-the-badge&amp;logo=github&amp;label=followers" alt="followers"></a>
-<a href="https://github.com/anthonyhann?tab=repositories"><img src="https://img.shields.io/badge/repos-27-0D1B2A?style=for-the-badge&amp;logo=github" alt="repos"></a>
+<a href="https://github.com/anthonyhann/openstudio-frontend"><img src="https://img.shields.io/badge/OpenStudio-beta-56C8F5?style=for-the-badge&amp;logo=electron&amp;logoColor=white" alt="OpenStudio beta"></a>
 <a href="https://x.com/AnthonyHan_"><img src="https://img.shields.io/badge/X-@AnthonyHan_-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @AnthonyHan_"></a>
 <a href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%88%E8%AE%A9AI%E5%85%88%E8%AF%95%E8%AF%95"><img src="https://img.shields.io/badge/小红书-先让AI先试试-FF2442?style=for-the-badge&amp;logo=xiaohongshu&amp;logoColor=white" alt="小红书：先让AI先试试"></a>
 <a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/微信群-让AI先试试-07C160?style=for-the-badge&amp;logo=wechat&amp;logoColor=white" alt="微信群：让AI先试试"></a>
 <a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/支持作者-微信打赏-1FA36B?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=white" alt="支持作者"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
+
+> [!IMPORTANT]
+> **Now building · OpenStudio** — 人机共编的口播视频工程容器。脚本冻结 → AI 分镜 → 配音 → 模板/代码候选 → 逐帧渲染 → 封面 → 盲预测 → 发布包。<br>
+> **One project container for human + Agent video production.** [桌面端](https://github.com/anthonyhann/openstudio-frontend) · [后端引擎](https://github.com/anthonyhann/openstudio-backend)
 
 ## 🕸️ Agent 基建
 
-<a href="https://github.com/anthonyhann/agent-mesh"><img src="assets/card-agent-mesh.svg?v=3" width="100%" alt="agent-mesh：一群 Agent，像团队一样干活。"></a>
+<a href="https://github.com/anthonyhann/agent-mesh"><img src="assets/card-agent-mesh.svg?v=4" width="100%" alt="agent-mesh：一群 Agent，像团队一样干活。8 个引擎、并行 DAG、可追溯运行历史。"></a>
 
 <b>一群 Agent，像团队一样干活。</b>把 dsh / codex / opencode / hermes / claude 等 CLI 编排成一张可派单、可验收、可追溯的多智能体网络：机器可校验的验收标准、并行 DAG 流水线、运行历史与流程图回放。<br>
 <b>One mesh of agents, working like a team.</b> Orchestrate AI CLI workers into a dispatchable, verifiable, traceable multi-agent network — machine-checkable acceptance, parallel DAG pipelines, run history and flow replay.
 
-<a href="https://github.com/anthonyhann/agent-mesh"><img src="https://img.shields.io/github/stars/anthonyhann/agent-mesh?style=for-the-badge&amp;logo=github&amp;label=agent-mesh&amp;color=E8B33C" alt="agent-mesh stars"></a>
+<a href="https://github.com/anthonyhann/agent-mesh"><img src="https://img.shields.io/badge/engines-8-E8B33C?style=for-the-badge" alt="8 CLI engines"></a>
+<a href="https://github.com/anthonyhann/agent-mesh"><img src="https://img.shields.io/badge/pipeline-parallel_DAG-E8B33C?style=for-the-badge" alt="parallel DAG pipeline"></a>
+<a href="https://github.com/anthonyhann/agent-mesh"><img src="https://img.shields.io/badge/run_history-traceable-E8B33C?style=for-the-badge" alt="traceable run history"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
 
 ## 🎬 AI 视频
 
-<a href="https://github.com/anthonyhann/motion-director"><img src="assets/card-motion-director.svg?v=3" width="100%" alt="motion-director：视频是算出来的，不是抽出来的。"></a>
+<a href="https://github.com/anthonyhann/openstudio-frontend"><img src="assets/card-openstudio.svg?v=4" width="100%" alt="OpenStudio：一条片，从脚本长成工程。人机共编，5 套封面骨架、G0–G8 闸门。"></a>
 
-<b>视频是算出来的，不是抽出来的。</b>spec 驱动、逐帧确定性渲染的本地优先视频工程工具：人和 Agent 在三个区域里共存，最终交付可直接进剪辑软件的 NLE 工程。非商业许可。<br>
-<b>Video is computed, not sampled.</b> A local-first, spec-driven video engineering tool with deterministic frame rendering, three-zone human/agent co-existence, and NLE delivery. Noncommercial.
+<b>一条片，从脚本长成工程。</b>OpenStudio 是本地优先的人机共编视频工程容器：脚本冻结、AI 分镜、克隆/服务商配音、模板与代码候选、逐帧渲染、G0–G8 闸门，再接封面、盲预测和发布包。人和 Agent 在同一份影片上操作，签位与发布权始终归 owner。<br>
+<b>One film grows from script to editable project.</b> OpenStudio is a local-first human + Agent production container: script freeze, storyboard, cloned/provider voice, template/code candidates, frame rendering, G0–G8 gates, covers, blind prediction and publish packages. Agents can propose; the owner still signs and publishes.
 
-<a href="https://github.com/anthonyhann/motion-director"><img src="https://img.shields.io/github/stars/anthonyhann/motion-director?style=for-the-badge&amp;logo=github&amp;label=motion-director&amp;color=56C8F5" alt="motion-director stars"></a>
+[▶ 桌面端](https://github.com/anthonyhann/openstudio-frontend) · [⚙ 后端引擎](https://github.com/anthonyhann/openstudio-backend)
+
+<a href="https://github.com/anthonyhann/openstudio-backend"><img src="https://img.shields.io/badge/cover_templates-5-56C8F5?style=for-the-badge" alt="5 cover templates"></a>
+<a href="https://github.com/anthonyhann/openstudio-backend"><img src="https://img.shields.io/badge/gates-G0--G8-E8B33C?style=for-the-badge" alt="G0 to G8 gates"></a>
+<a href="https://github.com/anthonyhann/openstudio-frontend"><img src="https://img.shields.io/badge/publish_presets-6-56C8F5?style=for-the-badge" alt="6 publish presets"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
 
 ## ⚒️ Skill 工程
 
-<a href="https://github.com/anthonyhann/skill-creator"><img src="assets/card-skill-creator.svg?v=3" width="100%" alt="skill-creator：一句模糊的话，长成能干的 skill。"></a>
+<a href="https://github.com/anthonyhann/skill-creator"><img src="assets/card-skill-creator.svg?v=4" width="100%" alt="skill-creator：一句模糊的话，长成能干的 skill。P1–P5 模式库、证据门、validators。"></a>
 
 <b>一句模糊的话，长成能干的 skill。</b>P1–P5 模式库 + 证据门 + validators，把一个想法变成可执行的 SKILL.md；[skill-creator-pipeline](https://github.com/anthonyhann/skill-creator-pipeline) 再加 5 阶段流水线、4 道质量门和评测-修复循环；[skill-eval-optimizer](https://github.com/anthonyhann/skill-eval-optimizer) 像训练模型一样训练你的 skill：8 维评分 + 爬山优化 + git 棘轮。<br>
 <b>A vague sentence grows into a working skill.</b> P1–P5 pattern library, evidence gates and validators; the pipeline adds 5 phases, 4 quality gates and an eval-repair loop; the optimizer trains your skills like a model — 8-dimension scoring, hill-climbing, git ratchet.
 
-<a href="https://github.com/anthonyhann/skill-creator"><img src="https://img.shields.io/github/stars/anthonyhann/skill-creator?style=for-the-badge&amp;logo=github&amp;label=skill-creator&amp;color=E8B33C" alt="skill-creator stars"></a>
-<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="assets/card-knowledge-wiki.svg?v=3" width="100%" alt="knowledge-wiki：知识是编译出来的，不是存出来的。"></a>
+<a href="https://github.com/anthonyhann/skill-creator"><img src="https://img.shields.io/badge/patterns-P1--P5-E8B33C?style=for-the-badge" alt="P1-P5 pattern library"></a>
+<a href="https://github.com/anthonyhann/skill-creator"><img src="https://img.shields.io/badge/evidence-gated-E8B33C?style=for-the-badge" alt="evidence gates"></a>
+<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="assets/card-knowledge-wiki.svg?v=4" width="100%" alt="knowledge-wiki：知识是编译出来的，不是存出来的。12 类型模板、14 步录入、3 层边信任。"></a>
 
 <b>知识是编译出来的，不是存出来的。</b>面向 AI coding agent 的治理型知识图谱 skill：12 类型模板、14 步录入、3 层边信任模型，让团队的 AI 一开口就有据可查。<br>
 <b>Knowledge is compiled, not just stored.</b> A governed knowledge-graph skill for AI coding agents — 12 typed templates, 14-step ingestion, 3-tier edge trust model.
 
-<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="https://img.shields.io/github/stars/anthonyhann/knowledge-wiki?style=for-the-badge&amp;logo=github&amp;label=knowledge-wiki&amp;color=E8B33C" alt="knowledge-wiki stars"></a>
+<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="https://img.shields.io/badge/templates-12-E8B33C?style=for-the-badge" alt="12 typed templates"></a>
+<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="https://img.shields.io/badge/ingestion-14_steps-E8B33C?style=for-the-badge" alt="14-step ingestion"></a>
+<a href="https://github.com/anthonyhann/knowledge-wiki"><img src="https://img.shields.io/badge/trust-3_tiers-E8B33C?style=for-the-badge" alt="3-tier trust"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
 
 ## 🧾 本地数据可见性
 
-<a href="https://github.com/anthonyhann/token-pilot"><img src="assets/card-token-pilot.svg?v=3" width="100%" alt="token-pilot：AI 账单，一抬头就看见。"></a>
+<a href="https://github.com/anthonyhann/token-pilot"><img src="assets/card-token-pilot.svg?v=4" width="100%" alt="token-pilot：AI 账单，一抬头就看见。只读本地日志，数据不出本机。"></a>
 
 <b>AI 账单，一抬头就看见。</b>只读本地日志，所有 AI 工具的 token 消耗聚成一屏仪表盘，数据不出本机——你的账单你做主。<br>
 <b>Every AI bill, right where you can see it.</b> Read-only local log parsing that turns every AI tool's token spend into one dashboard. Data never leaves your machine.
 
-<a href="https://github.com/anthonyhann/token-pilot"><img src="https://img.shields.io/github/stars/anthonyhann/token-pilot?style=for-the-badge&amp;logo=github&amp;label=token-pilot&amp;color=56C8F5" alt="token-pilot stars"></a>
+<a href="https://github.com/anthonyhann/token-pilot"><img src="https://img.shields.io/badge/logs-local_only-56C8F5?style=for-the-badge" alt="local-only logs"></a>
+<a href="https://github.com/anthonyhann/token-pilot"><img src="https://img.shields.io/badge/upload-zero-56C8F5?style=for-the-badge" alt="zero upload"></a>
 
-<a href="https://github.com/anthonyhann/chinese-history"><img src="assets/card-chinese-history.svg?v=3" width="100%" alt="chinese-history：3327 件文物，件件可溯源。"></a>
+<a href="https://github.com/anthonyhann/chinese-history"><img src="assets/card-chinese-history.svg?v=4" width="100%" alt="chinese-history：3327 件文物，件件可溯源。370 人物、162 事件、551 年号。"></a>
 
 <b>3327 件文物，件件可溯源。</b>结构化中华历史开源数据库：370 人物、162 事件、551 年号、3327 件博物馆文物（Met + Cleveland CC0），JSON + SQLite 双格式，每条记录强制带来源。<br>
 <b>3,327 artifacts, every one traceable.</b> A structured open database of Chinese history: 370 persons, 162 events, 551 reign eras, 3,327 museum artifacts (Met + Cleveland, CC0). JSON + SQLite, sources mandatory.
 
-<a href="https://github.com/anthonyhann/chinese-history"><img src="https://img.shields.io/github/stars/anthonyhann/chinese-history?style=for-the-badge&amp;logo=github&amp;label=chinese-history&amp;color=E8B33C" alt="chinese-history stars"></a>
+<a href="https://github.com/anthonyhann/chinese-history"><img src="https://img.shields.io/badge/artifacts-3%2C327-E8B33C?style=for-the-badge" alt="3,327 artifacts"></a>
+<a href="https://github.com/anthonyhann/chinese-history"><img src="https://img.shields.io/badge/entities-4%2C497-E8B33C?style=for-the-badge" alt="4,497 entities"></a>
+<a href="https://github.com/anthonyhann/chinese-history"><img src="https://img.shields.io/badge/sources-mandatory-E8B33C?style=for-the-badge" alt="sources mandatory"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
+</picture>
+
+## 🙋 关于我
+
+我是 Anthony，在公开造 AI Agent 工具，也在做 OpenStudio：让人和 Agent 在同一份影片上工作。我的偏好很朴素——本地优先、可验证、可回滚；能公开跑一遍的，就不靠形容词。<br>
+<b>I'm Anthony. I build agent tools in public and OpenStudio, a shared workspace where humans and agents edit the same film. Local-first, verifiable, reversible — show the run, not the adjectives.</b>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
 
 ## 💬 社区与支持 · Community & Support
@@ -119,13 +145,15 @@
 也可以在 <a href="https://x.com/AnthonyHan_">X（@AnthonyHan_）</a> 上找我。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=3">
-  <img src="assets/divider-dark.svg?v=3" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
+  <img src="assets/divider-dark.svg?v=4" width="100%" alt="">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=3">
-  <img src="assets/footer-dark.svg?v=3" width="100%" alt="觉得有用的话，一颗 star 就是对我最大的鼓励。If something here sparks an idea, a star means a lot.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=4">
+  <img src="assets/footer-dark.svg?v=4" width="100%" alt="觉得有用的话，一颗 star 就是对我最大的鼓励。If something here sparks an idea, a star means a lot.">
 </picture>
+
+<sub>Code MIT · profile text, QR codes and brand assets reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).</sub>
