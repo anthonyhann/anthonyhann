@@ -222,6 +222,8 @@ PROJECTS = [
      ["8 engines", "DAG", "TUI board"], image_or_motif(f"data:image/gif;base64,{IMG_AGENT_MESH}" if IMG_AGENT_MESH else "", "#F7F9FB", "xMidYMid meet", "graph")),
     ("openstudio", "🎬", CYAN, "一条片，从脚本长成工程。", "One film grows from script to editable project.",
      ["human+agent", "5 covers", "G0–G8"], ("motif", "film", None, None)),
+    ("vibe-motion-model", "🎞️", GOLD, "可跑的动效白模库，不是截图箱。", "Runnable motion white models, not screenshots.",
+     ["352 white models", "541 teardowns", "278 terms"], ("motif", "motion", None, None)),
     ("skill-creator", "⚒️", GOLD, "一句模糊的话，长成能干的 skill。", "A vague sentence grows into a working skill.",
      ["P1–P5", "evidence gates", "validators"], ("motif", "pipeline", None, None)),
     ("skill-eval-optimizer", "📈", CYAN, "skill 也能像模型一样训练。", "Train your skills like a model.",
@@ -243,6 +245,21 @@ def motif(kind: str, x: int, y: int, w: int, h: int, a1: str, a2: str) -> str:
 <g class="pul p2"><rect x="{cx-120}" y="{cy-75}" width="240" height="150" rx="10" fill="none" stroke="{a2}" stroke-opacity=".75" stroke-width="1.5"/></g>
 <rect x="{cx-90}" y="{cy-55}" width="180" height="110" rx="8" fill="none" stroke="{a1}" stroke-width="2"/>
 <path d="M{cx-14} {cy-22}L{cx+22} {cy}L{cx-14} {cy+22}Z" fill="{a1}"/>'''
+    elif kind == "motion":
+        # Spring curve + 3-track deterministic motion timeline (matches vibe-motion-model identity)
+        s = f'''<g stroke="{a2}" stroke-opacity=".22" stroke-width="1">
+<line x1="{x+32}" y1="{y+48}" x2="{x+w-32}" y2="{y+48}"/><line x1="{x+32}" y1="{y+108}" x2="{x+w-32}" y2="{y+108}"/><line x1="{x+32}" y1="{y+168}" x2="{x+w-32}" y2="{y+168}"/>
+</g>
+<path d="M{x+40} {y+112} C{x+92} {y+112} {x+112} {y+48} {x+164} {y+56} C{x+204} {y+62} {x+224} {y+92} {x+266} {y+78} C{x+314} {y+63} {x+356} {y+78} {x+w-44} {y+74}" fill="none" stroke="{a1}" stroke-width="2.6" stroke-linecap="round"/>
+<circle class="pul" cx="{x+164}" cy="{y+56}" r="6" fill="{a1}"/>
+<circle class="pul p2" cx="{x+266}" cy="{y+78}" r="5" fill="{a2}"/>
+<rect x="{x+40}" y="{y+142}" width="128" height="16" rx="5" fill="{a1}" fill-opacity=".9"/>
+<rect x="{x+178}" y="{y+142}" width="164" height="16" rx="5" fill="{a2}" fill-opacity=".85"/>
+<rect x="{x+352}" y="{y+142}" width="124" height="16" rx="5" fill="{a1}" fill-opacity=".45"/>
+<rect x="{x+40}" y="{y+172}" width="196" height="13" rx="4" fill="#233344"/>
+<rect class="pul p3" x="{x+246}" y="{y+172}" width="120" height="13" rx="4" fill="{a2}" fill-opacity=".5"/>
+<rect x="{x+376}" y="{y+172}" width="100" height="13" rx="4" fill="#233344"/>
+<text x="{x+40}" y="{y+218}" font-family="{FMONO}" font-size="13" fill="{MUTED}">preview.html · 0 external links · 6/6 hash proof</text>'''
     elif kind == "pipeline":
         pts = [(cx-160, cy), (cx-55, cy), (cx+55, cy), (cx+160, cy)]
         s = f'<path d="M{pts[0][0]} {cy}H{pts[3][0]}" stroke="{a2}" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 8"/>'
@@ -315,8 +332,12 @@ for light in (False, True):
     (ASSETS / f"header-{suffix}.svg").write_text(header(light))
     (ASSETS / f"divider-{suffix}.svg").write_text(divider(light))
     (ASSETS / f"footer-{suffix}.svg").write_text(footer(light))
+IMAGE_BACKED = {"token-pilot": IMG_TOKEN_PILOT, "agent-mesh": IMG_AGENT_MESH, "chinese-history": IMG_CHINESE_HISTORY}
 for p in PROJECTS:
-    (ASSETS / f"card-{p[0]}.svg").write_text(card(*p))
+    out_svg = ASSETS / f"card-{p[0]}.svg"
+    if p[0] in IMAGE_BACKED and not IMAGE_BACKED[p[0]] and out_svg.exists():
+        continue
+    out_svg.write_text(card(*p))
 
 total = sum(f.stat().st_size for f in ASSETS.glob("*.svg"))
 print(f"generated: {len(list(ASSETS.glob('*.svg')))} files, total {total/1024:.0f} KB")

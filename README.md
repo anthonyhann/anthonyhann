@@ -8,6 +8,7 @@
 <b>Building in public. Agent tooling should be dispatchable, evaluable and traceable; video tooling should be reproducible — one film that both humans and agents can keep editing.</b>
 
 <a href="https://github.com/anthonyhann/openstudio-frontend"><img src="https://img.shields.io/badge/OpenStudio-beta-56C8F5?style=for-the-badge&amp;logo=electron&amp;logoColor=white" alt="OpenStudio beta"></a>
+<a href="https://anthonyhann.github.io/vibe-motion-model/workbench.html"><img src="https://img.shields.io/badge/Vibe_Motion_Model-v1.0.0-E8B33C?style=for-the-badge" alt="Vibe Motion Model v1.0.0"></a>
 <a href="https://x.com/AnthonyHan_"><img src="https://img.shields.io/badge/X-@AnthonyHan_-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @AnthonyHan_"></a>
 <a href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%88%E8%AE%A9AI%E5%85%88%E8%AF%95%E8%AF%95"><img src="https://img.shields.io/badge/小红书-先让AI先试试-FF2442?style=for-the-badge&amp;logo=xiaohongshu&amp;logoColor=white" alt="小红书：先让AI先试试"></a>
 <a href="#-社区与支持--community--support"><img src="https://img.shields.io/badge/微信群-让AI先试试-07C160?style=for-the-badge&amp;logo=wechat&amp;logoColor=white" alt="微信群：让AI先试试"></a>
@@ -20,8 +21,8 @@
 </picture>
 
 > [!IMPORTANT]
-> **Now building · OpenStudio** — 人机共编的口播视频工程容器。脚本冻结 → AI 分镜 → 配音 → 模板/代码候选 → 逐帧渲染 → 封面 → 盲预测 → 发布包。<br>
-> **One project container for human + Agent video production.** [桌面端](https://github.com/anthonyhann/openstudio-frontend) · [后端引擎](https://github.com/anthonyhann/openstudio-backend)
+> **Now building · OpenStudio &amp; Vibe Motion Model** — 人机共编的口播视频工程容器（[OpenStudio](https://github.com/anthonyhann/openstudio-frontend)），以及新开源的 **352 个零外链离线动效白模库**（[vibe-motion-model v1.0.0](https://github.com/anthonyhann/vibe-motion-model/releases/tag/v1.0.0) · [▶ 在线工作台](https://anthonyhann.github.io/vibe-motion-model/workbench.html)）。<br>
+> **Human + Agent video production stack.** [OpenStudio Desktop](https://github.com/anthonyhann/openstudio-frontend) · [Backend Engine](https://github.com/anthonyhann/openstudio-backend) · [Vibe Motion Model Live Workbench](https://anthonyhann.github.io/vibe-motion-model/workbench.html)
 
 ## 🕸️ Agent 基建
 
@@ -53,6 +54,17 @@
 <a href="https://github.com/anthonyhann/openstudio-backend"><img src="https://img.shields.io/badge/gates-G0--G8-E8B33C?style=for-the-badge" alt="G0 to G8 gates"></a>
 <a href="https://github.com/anthonyhann/openstudio-frontend"><img src="https://img.shields.io/badge/publish_presets-6-56C8F5?style=for-the-badge" alt="6 publish presets"></a>
 
+<a href="https://github.com/anthonyhann/vibe-motion-model"><img src="assets/card-vibe-motion-model.svg?v=5" width="100%" alt="vibe-motion-model：可跑的动效白模库，不是截图箱。352 个零外链白模、541 条爆款拆解、278 条受控运动词汇。"></a>
+
+<b>可跑的动效白模库，不是截图收集箱。</b>352 个双击即跑的零外链 Canvas 白模（240 MIT + 112 爆款自撰）、541 条真实爆款结构拆解（0 原片帧）、278 条带参数的受控运动词汇，配单文件离线工作台与 `llms.txt`，让人和 Agent 读同一份事实源；配套视频技能导航见 [awesome-motion-skills](https://github.com/anthonyhann/awesome-motion-skills)。<br>
+<b>Runnable motion white models, not a screenshot graveyard.</b> 352 zero-external-link HTML5 Canvas white models (240 MIT + 112 self-authored viral layouts), 541 structured viral teardowns (0 source frames), and 278 measurable motion vocabulary terms — with a single-file Workbench and `llms.txt` for humans and AI agents. Companion curated index: [awesome-motion-skills](https://github.com/anthonyhann/awesome-motion-skills).
+
+[▶ 在线工作台 Workbench](https://anthonyhann.github.io/vibe-motion-model/workbench.html) · [🗂 平铺图鉴 Gallery](https://anthonyhann.github.io/vibe-motion-model/gallery.html) · [📦 v1.0.0 Release](https://github.com/anthonyhann/vibe-motion-model/releases/tag/v1.0.0)
+
+<a href="https://anthonyhann.github.io/vibe-motion-model/workbench.html"><img src="https://img.shields.io/badge/white_models-352-E8B33C?style=for-the-badge" alt="352 offline white models"></a>
+<a href="https://github.com/anthonyhann/vibe-motion-model"><img src="https://img.shields.io/badge/viral_teardowns-541-56C8F5?style=for-the-badge" alt="541 viral teardowns"></a>
+<a href="https://github.com/anthonyhann/vibe-motion-model/blob/main/specs/%E8%BF%90%E5%8A%A8%E8%AF%8D%E6%B1%87%E8%A1%A8.md"><img src="https://img.shields.io/badge/motion_vocab-278_terms-E8B33C?style=for-the-badge" alt="278 motion terms"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg?v=4">
@@ -68,6 +80,10 @@
 
 <a href="https://github.com/anthonyhann/skill-creator"><img src="https://img.shields.io/badge/patterns-P1--P5-E8B33C?style=for-the-badge" alt="P1-P5 pattern library"></a>
 <a href="https://github.com/anthonyhann/skill-creator"><img src="https://img.shields.io/badge/evidence-gated-E8B33C?style=for-the-badge" alt="evidence gates"></a>
+<a href="https://github.com/anthonyhann/agent-skills"><img src="https://img.shields.io/badge/agent--skills-16_skills-56C8F5?style=for-the-badge" alt="16 agent skills"></a>
+<a href="https://github.com/anthonyhann/deai-zh"><img src="https://img.shields.io/badge/deai--zh-177_rules-56C8F5?style=for-the-badge" alt="deai-zh 177 rules"></a>
+
+> 近期发布的开箱即用技能包：[agent-skills](https://github.com/anthonyhann/agent-skills)（16 个研发与安全 skill，一条命令 `npx skills add anthonyhann/agent-skills`） · [deai-zh](https://github.com/anthonyhann/deai-zh)（177 条带出处的中文去 AI 味规则，零依赖）
 <a href="https://github.com/anthonyhann/knowledge-wiki"><img src="assets/card-knowledge-wiki.svg?v=4" width="100%" alt="knowledge-wiki：知识是编译出来的，不是存出来的。12 类型模板、14 步录入、3 层边信任。"></a>
 
 <b>知识是编译出来的，不是存出来的。</b>面向 AI coding agent 的治理型知识图谱 skill：12 类型模板、14 步录入、3 层边信任模型，让团队的 AI 一开口就有据可查。<br>
